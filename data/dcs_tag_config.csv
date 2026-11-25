@@ -1,0 +1,21 @@
+TagName,Description,EngUnits,RangeLow,RangeHigh,AlarmLo,AlarmHi,AlarmLoLo,AlarmHiHi,ScanRate_ms,DataType,IOAddress,Status
+1-TT-0101,Temperatura bulk reactor,°C,20,100,30.0,85.0,25.0,90.0,5000,FLOAT32,MOD:1:AI:20,ACTIVO
+1-TT-0103,Temperatura entrada chaqueta,°C,10,95,12.0,90.0,8.0,95.0,10000,FLOAT32,MOD:3:AI:14,ACTIVO
+1-TT-0104,Temperatura salida chaqueta,°C,15,90,18.0,85.0,12.0,90.0,10000,FLOAT32,MOD:1:AI:25,ACTIVO
+1-PT-0101,Presión reactor,kPag,0,1200,900.0,50.0,20.0,1000.0,5000,FLOAT32,MOD:4:AI:17,ACTIVO
+1-LT-0101,Nivel reactor,%,0,100,5.0,90.0,2.0,95.0,10000,FLOAT32,MOD:2:AI:26,ACTIVO
+1-WT-0501,Peso reactor (celdas de carga),kg,0,15000,200.0,12000.0,100.0,13000.0,10000,FLOAT32,MOD:1:AI:23,ACTIVO
+1-AT-0101,Velocidad agitador,RPM,0,250,,200.0,,220.0,10000,FLOAT32,MOD:4:AI:26,ACTIVO
+1-AT-0102,Corriente motor agitador,A,0,100,,70.0,,85.0,10000,FLOAT32,MOD:1:AI:27,ACTIVO
+1-FT-0201,Flujo alimentación estireno,kg/h,0,600,,500.0,,550.0,5000,FLOAT32,MOD:3:AI:09,ACTIVO
+1-FT-0202,Flujo alimentación butadieno,kg/h,0,400,,320.0,,370.0,5000,FLOAT32,MOD:2:AI:17,ACTIVO
+1-FT-0203,Flujo agua proceso,L/h,0,8000,,800.0,,900.0,10000,FLOAT32,MOD:1:AI:22,ACTIVO
+1-FT-0501,Flujo descarga producto,kg/h,0,2000,,1800.0,,1900.0,10000,FLOAT32,MOD:3:AI:00,ACTIVO
+1-XV-0301,Posición válvula agua enfriamiento,%,0,100,,,,,5000,FLOAT32,MOD:1:AI:17,ACTIVO
+1-FT-0301,Flujo agua enfriamiento,m3/h,0,50,,45.0,,48.0,10000,FLOAT32,MOD:4:AI:04,ACTIVO
+1-TT-0301,Temperatura suministro agua enfriamiento,°F,15,40,16.0,32.0,14.0,35.0,30000,FLOAT32,MOD:3:AI:11,ACTIVO
+1-AIT-0101,pH en línea reactor,pH,0,14,8.0,12.0,7.0,13.0,10000,FLOAT32,MOD:4:AI:13,ACTIVO
+1-TT-0105,Temperatura espacio cabeza reactor,°C,15,95,20.0,80.0,15.0,88.0,10000,FLOAT32,MOD:1:AI:10,ACTIVO
+1-PDT-0301,Presión diferencial chaqueta,kPa,0,120,,100.0,,110.0,10000,FLOAT32,MOD:4:AI:31,ACTIVO
+1-TT-0102,Temperatura fondo reactor (reemplazado),°C,15,95,20.0,85.0,15.0,90.0,10000,FLOAT32,MOD:1:AI:15,ACTIVO
+1-PT-0102,Presión espacio cabeza (descontinuado),kPag,0,1000,10.0,800.0,5.0,900.0,30000,FLOAT32,MOD:2:AI:28,INACTIVO

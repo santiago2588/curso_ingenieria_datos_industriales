@@ -1,0 +1,309 @@
+{
+  "bronze_manifest": {
+    "historian": {
+      "rows": 19161,
+      "cols": 4,
+      "sha256_prefix": "5cb6b9adede51ee6"
+    },
+    "opcua": {
+      "rows": 6495,
+      "cols": 28,
+      "sha256_prefix": "86bcbb21a7a80b7a"
+    },
+    "dcs_config": {
+      "rows": 20,
+      "cols": 13,
+      "sha256_prefix": "e85cbef0d32eccd7"
+    },
+    "lab": {
+      "rows": 89,
+      "cols": 14,
+      "sha256_prefix": "c9b8ce52bcc16379"
+    },
+    "events": {
+      "rows": 724,
+      "cols": 7,
+      "sha256_prefix": "f6501ff228a87bdb"
+    },
+    "tag_dict": {
+      "rows": 18,
+      "cols": 8,
+      "sha256_prefix": "09f62ad07575adb6"
+    }
+  },
+  "historian": {
+    "total_rows": 19161,
+    "quality_counts": {
+      "Good": 18591,
+      "Bad": 384,
+      "Questionable": 186
+    },
+    "frozen_episodes_count": 8,
+    "frozen_points_total": 140,
+    "frozen_episodes": [
+      {
+        "tag": "RX01:AT-102.PV",
+        "frozen_value": 29.26,
+        "streak_length": 14,
+        "start_time": "2025-01-07T12:00:43.529411",
+        "end_time": "2025-01-07T13:53:55.114754",
+        "duration_min": 113.19
+      },
+      {
+        "tag": "RX01:AT-102.PV",
+        "frozen_value": 19.25,
+        "streak_length": 9,
+        "start_time": "2025-01-10T12:35:02",
+        "end_time": "2025-01-10T13:58:28.352941",
+        "duration_min": 83.44
+      },
+      {
+        "tag": "RX01:AT-102.PV",
+        "frozen_value": 18.49,
+        "streak_length": 10,
+        "start_time": "2025-01-15T08:25:52.333333",
+        "end_time": "2025-01-15T11:30:34.307692",
+        "duration_min": 184.7
+      },
+      {
+        "tag": "RX01:PT-101.PV",
+        "frozen_value": 571.78,
+        "streak_length": 14,
+        "start_time": "2025-01-10T22:52:03.339578",
+        "end_time": "2025-01-11T02:22:04.380281",
+        "duration_min": 210.02
+      },
+      {
+        "tag": "RX01:PT-101.PV",
+        "frozen_value": 731.64,
+        "streak_length": 5,
+        "start_time": "2025-01-17T19:24:47.206896",
+        "end_time": "2025-01-17T19:45:01",
+        "duration_min": 20.23
+      },
+      {
+        "tag": "RX01:PT-101.PV",
+        "frozen_value": 352.75,
+        "streak_length": 5,
+        "start_time": "2025-01-18T23:14:02.952380",
+        "end_time": "2025-01-18T23:49:31.506493",
+        "duration_min": 35.48
+      },
+      {
+        "tag": "RX01:TT-101.PV",
+        "frozen_value": 50.53,
+        "streak_length": 13,
+        "start_time": "2025-01-22T02:07:03.962962",
+        "end_time": "2025-01-22T06:30:32.648351",
+        "duration_min": 263.48
+      },
+      {
+        "tag": "RX01:TT-104.PV",
+        "frozen_value": 48.3,
+        "streak_length": 70,
+        "start_time": "2025-01-13T05:59:59",
+        "end_time": "2025-01-16T08:29:00",
+        "duration_min": 4469.02
+      }
+    ],
+    "negative_impossible_count": 5,
+    "tt301_unit_f_min": 68.76,
+    "tt301_unit_f_max": 91.6
+  },
+  "opcua": {
+    "total_rows": 6495,
+    "duplicate_timestamps": 15,
+    "bad_sensor_failure_cells": 390,
+    "uncertain_cells": 204,
+    "status_issues_by_column": {
+      "Reactor_PT101_PV_StatusCode": {
+        "Bad_SensorFailure": 99,
+        "Uncertain_LastUsableValue": 51
+      },
+      "Reactor_AIT101_PV_StatusCode": {
+        "Bad_SensorFailure": 97,
+        "Uncertain_LastUsableValue": 51
+      },
+      "Reactor_TT105_PV_StatusCode": {
+        "Bad_SensorFailure": 97,
+        "Uncertain_LastUsableValue": 51
+      },
+      "Reactor_PDT301_PV_StatusCode": {
+        "Bad_SensorFailure": 97,
+        "Uncertain_LastUsableValue": 51
+      }
+    }
+  },
+  "metadata_contracts": {
+    "dcs_total_tags": 20,
+    "dcs_inactive_tags": [
+      "1-PT-0102"
+    ],
+    "dcs_inverted_alarms": [
+      {
+        "TagName": "1-PT-0101",
+        "AlarmLo": 900.0,
+        "AlarmHi": 50.0
+      }
+    ],
+    "dcs_fahrenheit_tags": [
+      "1-TT-0301"
+    ],
+    "tag_dict_total": 18,
+    "tag_dict_historian_only": [
+      "WT-501",
+      "FT-201",
+      "FT-202",
+      "FT-203",
+      "FT-501",
+      "FT-301",
+      "TT-301"
+    ],
+    "tag_dict_opcua_only": [
+      "AIT-101",
+      "TT-105",
+      "PDT-301"
+    ],
+    "tag_dict_shared": [
+      "TT-101",
+      "TT-103",
+      "TT-104",
+      "PT-101",
+      "LT-101",
+      "AT-101",
+      "AT-102",
+      "XV-301"
+    ],
+    "tag_dict_duplicate_descriptions": [
+      {
+        "tag_id": "TT-103",
+        "description": "Temperatura salida chaqueta"
+      },
+      {
+        "tag_id": "TT-104",
+        "description": "Temperatura salida chaqueta"
+      }
+    ]
+  },
+  "timezone_audit": {
+    "detected_optimal_lag_hours": -5,
+    "corr_at_lag_0": -0.5026,
+    "corr_at_optimal_lag": 0.9999,
+    "batch_vs_lims_negative_lag_batches": [
+      "LOTE-003",
+      "LOTE-009",
+      "LOTE-021",
+      "LOTE-022",
+      "LOTE-023",
+      "LOTE-024",
+      "LOTE-025",
+      "LOTE-026",
+      "LOTE-027",
+      "LOTE-028",
+      "LOTE-029",
+      "LOTE-030",
+      "LOTE-031",
+      "LOTE-032",
+      "LOTE-033",
+      "LOTE-034"
+    ]
+  },
+  "lims_audit": {
+    "total_samples": 89,
+    "status_counts": {
+      "Aprobado": 86,
+      "Repetici\u00f3n": 3
+    },
+    "missing_by_col": {
+      "conversion_pct": 11,
+      "solids_content_pct": 2,
+      "viscosity_cP": 9,
+      "pH": 5,
+      "particle_size_nm": 9,
+      "residual_monomer_ppm": 9
+    },
+    "iqr3_outliers": [
+      {
+        "sample_id": "LAB-0006",
+        "batch_id": "LOTE-003",
+        "column": "residual_monomer_ppm",
+        "value": 5340.0,
+        "iqr_upper": 2849.0
+      }
+    ]
+  },
+  "bronze_dq_score": 51.2,
+  "reconciliation_jan14_22": {
+    "TT101": {
+      "overlap_points": 10774,
+      "pearson_r": 0.9987,
+      "mean_diff": -0.1099,
+      "rmse": 0.9676
+    },
+    "TT103": {
+      "overlap_points": 10880,
+      "pearson_r": 0.9994,
+      "mean_diff": 0.0464,
+      "rmse": 0.4552
+    },
+    "TT104": {
+      "overlap_points": 7717,
+      "pearson_r": 0.9725,
+      "mean_diff": 0.4289,
+      "rmse": 3.0737
+    },
+    "PT101": {
+      "overlap_points": 10880,
+      "pearson_r": 0.9997,
+      "mean_diff": -0.2369,
+      "rmse": 6.4288
+    },
+    "LT101": {
+      "overlap_points": 10881,
+      "pearson_r": 0.9995,
+      "mean_diff": -0.0731,
+      "rmse": 0.7486
+    },
+    "WT501": {
+      "overlap_points": 10882,
+      "pearson_r": 0.9998,
+      "mean_diff": -7.2425,
+      "rmse": 68.0981
+    },
+    "AT101": {
+      "overlap_points": 10885,
+      "pearson_r": 0.9982,
+      "mean_diff": -0.0592,
+      "rmse": 2.6154
+    },
+    "AT102": {
+      "overlap_points": 10803,
+      "pearson_r": 0.9987,
+      "mean_diff": -0.0426,
+      "rmse": 0.6845
+    },
+    "XV301": {
+      "overlap_points": 10811,
+      "pearson_r": 0.9318,
+      "mean_diff": -1.4732,
+      "rmse": 11.2554
+    },
+    "FT301": {
+      "overlap_points": 10883,
+      "pearson_r": 0.9674,
+      "mean_diff": -0.0184,
+      "rmse": 3.3218
+    }
+  },
+  "silver_summary": {
+    "total_rows_1min": 24332,
+    "active_batch_rows": 17049,
+    "columns": 27,
+    "active_completeness_pct": 91.78,
+    "parquet_size_kb": 2689.9
+  },
+  "gold_summary": {
+    "batches_count": 43,
+    "parquet_size_kb": 15.9
+  }
+}

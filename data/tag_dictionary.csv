@@ -1,0 +1,19 @@
+tag_id,historian_name,opcua_node,dcs_name,description,eng_units,process_area,instrument_type
+TT-101,RX01:TT-101.PV,ns=2;s=Reactor.TT101.PV,1-TT-0101,Temperatura bulk reactor,°C,Reactor Batch RX-01,TT
+TT-103,RX01:TT-103.PV,ns=2;s=Reactor.TT103.PV,1-TT-0103,Temperatura salida chaqueta,°C,Reactor Batch RX-01,TT
+TT-104,RX01:TT-104.PV,ns=2;s=Reactor.TT104.PV,1-TT-0104,Temperatura salida chaqueta,°C,Reactor Batch RX-01,TT
+PT-101,RX01:PT-101.PV,ns=2;s=Reactor.PT101.PV,1-PT-0101,Presión reactor,kPag,Reactor Batch RX-01,PT
+LT-101,RX01:LT-101.PV,ns=2;s=Reactor.LT101.PV,1-LT-0101,Nivel reactor,%,Reactor Batch RX-01,LT
+WT-501,RX01:WT-501.PV,,1-WT-0501,Peso reactor (celdas de carga),kg,Reactor Batch RX-01,WT
+AT-101,RX01:AT-101.PV,ns=2;s=Reactor.AT101.PV,1-AT-0101,Velocidad agitador,RPM,Reactor Batch RX-01,AT
+AT-102,RX01:AT-102.PV,ns=2;s=Reactor.AT102.PV,1-AT-0102,Corriente motor agitador,A,Reactor Batch RX-01,AT
+FT-201,RX01:FT-201.PV,,1-FT-0201,Flujo alimentación estireno,kg/h,Reactor Batch RX-01,FT
+FT-202,RX01:FT-202.PV,,1-FT-0202,Flujo alimentación butadieno,kg/h,Reactor Batch RX-01,FT
+FT-203,RX01:FT-203.PV,,1-FT-0203,Flujo agua proceso,L/h,Reactor Batch RX-01,FT
+FT-501,RX01:FT-501.PV,,1-FT-0501,Flujo descarga producto,kg/h,Reactor Batch RX-01,FT
+XV-301,RX01:XV-301.PV,ns=2;s=Reactor.XV301.PV,1-XV-0301,Posición válvula agua enfriamiento,%,Reactor Batch RX-01,XV
+FT-301,RX01:FT-301.PV,,1-FT-0301,Flujo agua enfriamiento,m3/h,Reactor Batch RX-01,FT
+TT-301,RX01:TT-301.PV,,1-TT-0301,Temperatura suministro agua enfriamiento,°F,Reactor Batch RX-01,TT
+AIT-101,,ns=2;s=Reactor.AIT101.PV,1-AIT-0101,pH en línea reactor,pH,Reactor Batch RX-01,AIT
+TT-105,,ns=2;s=Reactor.TT105.PV,1-TT-0105,Temperatura espacio cabeza reactor,°C,Reactor Batch RX-01,TT
+PDT-301,,ns=2;s=Reactor.PDT301.PV,1-PDT-0301,Presión diferencial chaqueta,kPa,Reactor Batch RX-01,PDT
